@@ -49,6 +49,8 @@ My research interests lie in **Medical Robotics and Imaging**, with a particular
 
 ::: {.home-news__scroll}
 
+[2026-12-01] One paper accepted by [the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)](https://aaai.org/conference/aaai/aaai-27/).
+
 [2026-06-08] One paper accepted by [Hamlyn Symposium on Medical Robotics 2026](https://www.hamlynsymposium.org/) as an oral presentation.
 
 [2026-06-01] Received the Best Poster Award at the [IEEE ICRA 2026 RAMI Workshop](https://sites.google.com/view/rami-icra-2026-workshop/highlights).

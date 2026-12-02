@@ -3,6 +3,8 @@ title: "Publications"
 toc: false
 ---
 
+1. Mengke Zhang<sup>&dagger;</sup>, **Yameng Zhang**<sup>&dagger;</sup>, Tianyi Yang, Zhongliang Jiang. Pi3X-MoDiff: Expert-Routed Geometric Learning from Appearance-Diverse Patches for Sensorless Freehand 3-D Ultrasound Reconstruction. *The Forty-First AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+
 1. **Yameng Zhang**, Dianye Huang, Xiangyu Chu, K. W. Samuel Au, Zhongliang Jiang. Enhanced Freehand 3D Ultrasound Imaging with Fusion of White-Light and Ultrasound Imaging. *Hamlyn Symposium on Medical Robotics*, 2026. [Paper](https://www.hamlynsymposium.org/wp-content/uploads/2026/06/HSMR26-Proceedings-web.pdf)
 
 1. Nigel Nelson, ..., **Yameng Zhang**, et al. Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics. *arXiv preprint arXiv:2604.21017*, 2026. [Paper](https://arxiv.org/abs/2604.21017)
